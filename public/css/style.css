@@ -320,7 +320,7 @@ body.page-contacto {
 }
 .srv-card:hover {
     transform: translateY(-10px);
-    border-color: #C9C9C9;
+    border-color: #6B5224;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
 }
 .bg-1 {
@@ -359,7 +359,7 @@ body.page-contacto {
     font-family: 'New Rocker', cursive;
     font-size: 21px;
     font-weight: 400;
-    text-transform: uppercase;
+    text-transform: none;
     margin: 0 0 10px 0;
     color: #ffffff;
     line-height: 1.2;
@@ -376,7 +376,7 @@ body.page-contacto {
 .srv-line {
     height: 2px;
     width: 30px;
-    background-color: #8A8A8A;
+    background-color: #6B5224;
     transition: width 0.3s;
     margin-top: auto;
 }
@@ -394,7 +394,7 @@ body.page-contacto {
     align-items: center;
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0.68)),
-        url('../images/bckgrnd.jpg');
+        url('../images/inhtml2.png');
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -413,7 +413,7 @@ body.page-contacto {
     font-family: 'New Rocker', cursive;
     font-size: 55px;
     font-weight: 400;
-    text-transform: uppercase;
+    text-transform: none;
     letter-spacing: 2px;
     line-height: 1.1;
     margin: 0 0 20px 0;
@@ -446,14 +446,14 @@ body.page-contacto {
     display: flex;
     align-items: center;
     gap: 8px;
-    border: 2px solid #8A8A8A;
+    border: 2px solid #6B5224;
     color: #ffffff;
     padding: 15px 30px;
     border-radius: 4px;
     font-family: 'New Rocker', cursive;
     font-weight: 400;
     font-size: 16px;
-    text-transform: uppercase;
+    text-transform: none;
     letter-spacing: 1px;
     transition: all 0.3s;
     background-color: transparent;
@@ -461,6 +461,7 @@ body.page-contacto {
 .btn-outline-custom:hover {
     background-color: rgba(201, 201, 201, 0.10);
     box-shadow: 0 0 15px rgba(201, 201, 201, 0.30);
+    border-color: #6B5224;
 }
 .about-text .btn-outline-custom {
     display: inline-flex;
@@ -470,24 +471,32 @@ body.page-contacto {
    ESTILOS EXCLUSIVOS PARA EL FOOTER
    ========================================= */
 .main-footer {
-    background-color: #000000;
+    background:
+        url('../images/ftr.png') center/cover no-repeat;
     border-top: 1px solid #222222;
     padding: 32px 20px;
     text-align: center;
 }
 .footer-copy {
     font-family: 'Grenze', serif;
-    color: #6B5224;
+    color: #ffffff;
     font-size: 14px;
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 2px;
     margin: 0;
 }
+
+/* Inicio: footer unido visualmente a la sección anterior */
+.page-inicio .main-footer {
+    border-top: none;
+}
+
 /* =========================================
    ESTILOS EXCLUSIVOS PARA PÁGINA NOSOTROS
    ========================================= */
 .nosotros-page-bg {
+    --linea-nosotros: 1px solid rgba(255, 255, 255, 0.085);
     min-height: 100vh;
     background-color: #080808;
 }
@@ -504,6 +513,20 @@ body.page-contacto {
         ),
         url('../images/about1.jpg') center/cover no-repeat;
 }
+
+
+/* Nosotros: navbar + primera sección comparten el mismo fondo continuo */
+.page-nosotros .main-header {
+    background-color: transparent;
+}
+
+.page-nosotros .main-navbar {
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.14),
+        rgba(0, 0, 0, 0.14)
+    );
+    border-bottom: 1px solid #6B5224;
+}
 /* =========================================
    PORTADA / NUESTRA ESENCIA
    ========================================= */
@@ -517,7 +540,7 @@ body.page-contacto {
     /* El fondo lo pone .nosotros-top-background */
     background: transparent;
     /* Línea sutil para marcar el final de la portada */
-    border-bottom: 1px solid rgba(255, 255, 255, 0.035);
+    border-bottom: var(--linea-nosotros);
 }
 .nosotros-hero-content {
     width: 100%;
@@ -596,7 +619,7 @@ body.page-contacto {
        Solo oscurece un poquito esta zona para separarla visualmente. */
     background: rgba(0, 0, 0, 0.10);
     border-top: none;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    border-bottom: var(--linea-nosotros);
     box-shadow:
         inset 0 16px 30px rgba(0, 0, 0, 0.12),
         inset 0 -16px 30px rgba(0, 0, 0, 0.10);
@@ -666,7 +689,7 @@ body.page-contacto {
 }
 /* =========================================
    FONDO CONTINUO:
-   NUESTRA FORMA DE TRABAJAR + NUESTRO ESPACIO
+   NUESTRA FORMA DE TRABAJAR + NUESTRO ESPACIO + TU PRÓXIMO CORTE
    ========================================= */
 .nosotros-workspace-background {
     position: relative;
@@ -682,8 +705,8 @@ body.page-contacto {
    ========================================= */
 .nosotros-valores {
     background: transparent;
-    border-top: 1px solid rgba(255, 255, 255, 0.035);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.035);
+    border-top: none;
+    border-bottom: var(--linea-nosotros);
 }
 .nosotros-valores-inner {
     width: 100%;
@@ -741,7 +764,7 @@ body.page-contacto {
     margin: 0;
 }
 /* =========================================
-   NUESTRO ESPACIO
+   NUESTRO ESPACIO + TU PRÓXIMO CORTE
    ========================================= */
 .nosotros-espacio {
     max-width: none;
@@ -789,13 +812,8 @@ body.page-contacto {
     align-items: center;
     justify-content: center;
     overflow: hidden;
-    background:
-        url('../images/bckgrnd.jpg') center/cover no-repeat;
-}
-.nosotros-cta-overlay {
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.68);
+    background: transparent;
+    border-top: var(--linea-nosotros);
 }
 .nosotros-cta-content {
     position: relative;
@@ -2102,4 +2120,17 @@ img {
         height: 245px;
     }
 
+}
+
+/* Detalles dorados de Nosotros */
+.page-nosotros .nosotros-kicker,
+.page-nosotros .nosotros-section-label,
+.page-nosotros .nosotros-dato-texto,
+.page-nosotros .nosotros-valor-numero {
+    color: #6B5224;
+}
+
+.page-nosotros .nosotros-dato,
+.page-nosotros .nosotros-valor {
+    border-top-color: #6B5224;
 }
